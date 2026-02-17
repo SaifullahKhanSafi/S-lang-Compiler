@@ -1,0 +1,40 @@
+=========================================================
+          LEXICAL GRAMMAR SPECIFICATION
+=========================================================
+
+1. KEYWORDS (Exact Matches)
+   <keyword> ::= "start" | "finish" | "loop" | "condition" | "declare" 
+               | "output" | "input" | "function" | "return" | "break" 
+               | "continue" | "else"
+
+2. IDENTIFIERS
+   <identifier> ::= <uppercase_letter> <id_char_seq>
+   <id_char_seq> ::= <id_char> | <id_char> <id_char_seq> | ε  (Max 30 chars)
+   <id_char> ::= <lowercase_letter> | <digit> | "_"
+   <uppercase_letter> ::= "A".."Z"
+   <lowercase_letter> ::= "a".."z"
+
+3. LITERALS
+   <boolean_literal> ::= "true" | "false"
+   <integer_literal> ::= ["+" | "-"] <digit_seq>
+   <float_literal>   ::= ["+" | "-"] <digit_seq> "." <fractional_seq> [<exponent_part>]
+   <fractional_seq>  ::= 1 to 6 <digit>s
+   <exponent_part>   ::= ("e" | "E") ["+" | "-"] <digit_seq>
+   <string_literal>  ::= '"' <string_char_seq> '"'
+   <char_literal>    ::= "'" <char_char> "'"
+   <digit_seq>       ::= <digit> | <digit> <digit_seq>
+   <digit>           ::= "0".."9"
+
+4. OPERATORS
+   <arithmetic_op> ::= "+" | "-" | "*" | "/" | "%" | "**"
+   <relational_op> ::= "==" | "!=" | "<=" | ">=" | "<" | ">"
+   <logical_op>    ::= "&&" | "||" | "!"
+   <assignment_op> ::= "=" | "+=" | "-=" | "*=" | "/="
+   <inc_dec_op>    ::= "++" | "--"
+
+5. PUNCTUATORS
+   <punctuator> ::= "(" | ")" | "{" | "}" | "[" | "]" | "," | ";" | ":"
+
+6. COMMENTS
+   <single_line_comment> ::= "##" <any_char_except_newline>*
+   <multi_line_comment>  ::= "#*" <any_char_sequence> "*#"

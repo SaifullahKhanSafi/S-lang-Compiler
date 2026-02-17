@@ -1,0 +1,14 @@
+#* Testing complex arithmetic and relational expressions *#
+start
+    declare Result_1 = 10 + 5 * 2 ** 3 - 4 / 2;
+    declare Result_2 = (10 + 5) * (2 ** 3 - 4) / 2;
+    
+    declare X = 15;
+    declare Y = 20;
+    
+    condition ((X <= Y && X != 0) || !(Y == 20)) {
+        X += 5;
+        Y -= 10;
+        X *= 2;
+    }
+finish

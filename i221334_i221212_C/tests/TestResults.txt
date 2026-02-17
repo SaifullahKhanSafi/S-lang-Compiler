@@ -1,0 +1,677 @@
+TestResult1: 
+
+==================================================
+          RUNNING MANUAL SCANNER
+==================================================
+<KEYWORD, "start", Line: 6, Col: 1>
+<KEYWORD, "declare", Line: 8, Col: 5>
+<IDENTIFIER, "Count", Line: 8, Col: 13>
+<OPERATOR, "=", Line: 8, Col: 19>
+<INTEGER_LITERAL, "0", Line: 8, Col: 21>
+<PUNCTUATOR, ";", Line: 8, Col: 22>
+<KEYWORD, "declare", Line: 9, Col: 5>
+<IDENTIFIER, "Pi_value", Line: 9, Col: 13>
+<OPERATOR, "=", Line: 9, Col: 22>
+<FLOAT_LITERAL, "3.14159", Line: 9, Col: 24>
+<PUNCTUATOR, ";", Line: 9, Col: 31>
+<KEYWORD, "declare", Line: 10, Col: 5>
+<OPERATOR, "=", Line: 10, Col: 21>
+<BOOLEAN_LITERAL, "true", Line: 10, Col: 23>
+<PUNCTUATOR, ";", Line: 10, Col: 27>
+<KEYWORD, "declare", Line: 11, Col: 5>
+<IDENTIFIER, "Greeting", Line: 11, Col: 13>
+<OPERATOR, "=", Line: 11, Col: 22>
+<STRING_LITERAL, ""Hello, Lexer!"", Line: 11, Col: 24>
+<PUNCTUATOR, ";", Line: 11, Col: 39>
+<KEYWORD, "declare", Line: 12, Col: 5>
+<IDENTIFIER, "Letter", Line: 12, Col: 13>
+<OPERATOR, "=", Line: 12, Col: 20>
+<CHAR_LITERAL, "'A'", Line: 12, Col: 22>
+<PUNCTUATOR, ";", Line: 12, Col: 25>
+<KEYWORD, "loop", Line: 15, Col: 5>
+<PUNCTUATOR, "(", Line: 15, Col: 10>
+<IDENTIFIER, "Count", Line: 15, Col: 11>
+<OPERATOR, "<=", Line: 15, Col: 17>
+<INTEGER_LITERAL, "10", Line: 15, Col: 20>
+<PUNCTUATOR, ")", Line: 15, Col: 22>
+<PUNCTUATOR, "{", Line: 15, Col: 24>
+<IDENTIFIER, "Count", Line: 16, Col: 9>
+<OPERATOR, "++", Line: 16, Col: 14>
+<PUNCTUATOR, ";", Line: 16, Col: 16>
+<KEYWORD, "condition", Line: 18, Col: 9>
+<PUNCTUATOR, "(", Line: 18, Col: 19>
+<IDENTIFIER, "Count", Line: 18, Col: 20>
+<OPERATOR, "==", Line: 18, Col: 26>
+<INTEGER_LITERAL, "5", Line: 18, Col: 29>
+<PUNCTUATOR, ")", Line: 18, Col: 30>
+<PUNCTUATOR, "{", Line: 18, Col: 32>
+<KEYWORD, "output", Line: 19, Col: 13>
+<PUNCTUATOR, "(", Line: 19, Col: 19>
+<STRING_LITERAL, ""Halfway there!"", Line: 19, Col: 20>
+<PUNCTUATOR, ")", Line: 19, Col: 36>
+<PUNCTUATOR, ";", Line: 19, Col: 37>
+<KEYWORD, "continue", Line: 20, Col: 13>
+<PUNCTUATOR, ";", Line: 20, Col: 21>
+<PUNCTUATOR, "}", Line: 21, Col: 9>
+<KEYWORD, "else", Line: 21, Col: 11>
+<PUNCTUATOR, "{", Line: 21, Col: 16>
+<IDENTIFIER, "Count", Line: 22, Col: 13>
+<OPERATOR, "+=", Line: 22, Col: 19>
+<INTEGER_LITERAL, "1", Line: 22, Col: 22>
+<PUNCTUATOR, ";", Line: 22, Col: 23>
+<PUNCTUATOR, "}", Line: 23, Col: 9>
+<PUNCTUATOR, "}", Line: 24, Col: 5>
+<KEYWORD, "function", Line: 27, Col: 5>
+<IDENTIFIER, "Calculate_sum", Line: 27, Col: 14>
+<PUNCTUATOR, "(", Line: 27, Col: 27>
+<PUNCTUATOR, ")", Line: 27, Col: 28>
+<PUNCTUATOR, "{", Line: 27, Col: 30>
+<KEYWORD, "declare", Line: 28, Col: 9>
+<IDENTIFIER, "Total_sum_2024", Line: 28, Col: 17>
+<OPERATOR, "=", Line: 28, Col: 32>
+<INTEGER_LITERAL, "100", Line: 28, Col: 34>
+<OPERATOR, "*", Line: 28, Col: 38>
+<FLOAT_LITERAL, "2.5e2", Line: 28, Col: 40>
+<PUNCTUATOR, ";", Line: 28, Col: 45>
+<KEYWORD, "return", Line: 29, Col: 9>
+<IDENTIFIER, "Total_sum_2024", Line: 29, Col: 16>
+<PUNCTUATOR, ";", Line: 29, Col: 30>
+<PUNCTUATOR, "}", Line: 30, Col: 5>
+<KEYWORD, "finish", Line: 32, Col: 1>
+
+--- Scanner Statistics ---
+Total Tokens Found: 75
+Lines Processed: 32
+Comments Removed: 4
+
+=== Lexical Errors Detected (1) ===
+Type: Invalid Identifier | Line: 10   | Col: 13   | Lexeme: 'IsValid'  | Reason: Exceeds length limits or contains invalid characters.
+
+--- Symbol Table ---
+Name                 | Type            | First Occur | Frequency
+----------------------------------------------------------------
+Count                | IDENTIFIER      | Line: 8     | Freq: 5
+Pi_value             | IDENTIFIER      | Line: 9     | Freq: 1
+Greeting             | IDENTIFIER      | Line: 11    | Freq: 1
+Letter               | IDENTIFIER      | Line: 12    | Freq: 1
+Calculate_sum        | IDENTIFIER      | Line: 27    | Freq: 1
+Total_sum_2024       | IDENTIFIER      | Line: 28    | Freq: 2
+
+==================================================
+          RUNNING JFLEX SCANNER
+==================================================
+<KEYWORD, "start", Line: 6, Col: 1>
+<KEYWORD, "declare", Line: 8, Col: 5>
+<IDENTIFIER, "Count", Line: 8, Col: 13>
+<OPERATOR, "=", Line: 8, Col: 19>
+<INTEGER_LITERAL, "0", Line: 8, Col: 21>
+<PUNCTUATOR, ";", Line: 8, Col: 22>
+<KEYWORD, "declare", Line: 9, Col: 5>
+<IDENTIFIER, "Pi_value", Line: 9, Col: 13>
+<OPERATOR, "=", Line: 9, Col: 22>
+<FLOAT_LITERAL, "3.14159", Line: 9, Col: 24>
+<PUNCTUATOR, ";", Line: 9, Col: 31>
+<KEYWORD, "declare", Line: 10, Col: 5>
+<IDENTIFIER, "Is", Line: 10, Col: 13>
+<IDENTIFIER, "Valid", Line: 10, Col: 15>
+<OPERATOR, "=", Line: 10, Col: 21>
+<BOOLEAN_LITERAL, "true", Line: 10, Col: 23>
+<PUNCTUATOR, ";", Line: 10, Col: 27>
+<KEYWORD, "declare", Line: 11, Col: 5>
+<IDENTIFIER, "Greeting", Line: 11, Col: 13>
+<OPERATOR, "=", Line: 11, Col: 22>
+<STRING_LITERAL, ""Hello, Lexer!"", Line: 11, Col: 24>
+<PUNCTUATOR, ";", Line: 11, Col: 39>
+<KEYWORD, "declare", Line: 12, Col: 5>
+<IDENTIFIER, "Letter", Line: 12, Col: 13>
+<OPERATOR, "=", Line: 12, Col: 20>
+<CHAR_LITERAL, "'A'", Line: 12, Col: 22>
+<PUNCTUATOR, ";", Line: 12, Col: 25>
+<KEYWORD, "loop", Line: 15, Col: 5>
+<PUNCTUATOR, "(", Line: 15, Col: 10>
+<IDENTIFIER, "Count", Line: 15, Col: 11>
+<OPERATOR, "<=", Line: 15, Col: 17>
+<INTEGER_LITERAL, "10", Line: 15, Col: 20>
+<PUNCTUATOR, ")", Line: 15, Col: 22>
+<PUNCTUATOR, "{", Line: 15, Col: 24>
+<IDENTIFIER, "Count", Line: 16, Col: 9>
+<OPERATOR, "++", Line: 16, Col: 14>
+<PUNCTUATOR, ";", Line: 16, Col: 16>
+<KEYWORD, "condition", Line: 18, Col: 9>
+<PUNCTUATOR, "(", Line: 18, Col: 19>
+<IDENTIFIER, "Count", Line: 18, Col: 20>
+<OPERATOR, "==", Line: 18, Col: 26>
+<INTEGER_LITERAL, "5", Line: 18, Col: 29>
+<PUNCTUATOR, ")", Line: 18, Col: 30>
+<PUNCTUATOR, "{", Line: 18, Col: 32>
+<KEYWORD, "output", Line: 19, Col: 13>
+<PUNCTUATOR, "(", Line: 19, Col: 19>
+<STRING_LITERAL, ""Halfway there!"", Line: 19, Col: 20>
+<PUNCTUATOR, ")", Line: 19, Col: 36>
+<PUNCTUATOR, ";", Line: 19, Col: 37>
+<KEYWORD, "continue", Line: 20, Col: 13>
+<PUNCTUATOR, ";", Line: 20, Col: 21>
+<PUNCTUATOR, "}", Line: 21, Col: 9>
+<KEYWORD, "else", Line: 21, Col: 11>
+<PUNCTUATOR, "{", Line: 21, Col: 16>
+<IDENTIFIER, "Count", Line: 22, Col: 13>
+<OPERATOR, "+=", Line: 22, Col: 19>
+<INTEGER_LITERAL, "1", Line: 22, Col: 22>
+<PUNCTUATOR, ";", Line: 22, Col: 23>
+<PUNCTUATOR, "}", Line: 23, Col: 9>
+<PUNCTUATOR, "}", Line: 24, Col: 5>
+<KEYWORD, "function", Line: 27, Col: 5>
+<IDENTIFIER, "Calculate_sum", Line: 27, Col: 14>
+<PUNCTUATOR, "(", Line: 27, Col: 27>
+<PUNCTUATOR, ")", Line: 27, Col: 28>
+<PUNCTUATOR, "{", Line: 27, Col: 30>
+<KEYWORD, "declare", Line: 28, Col: 9>
+<IDENTIFIER, "Total_sum_2024", Line: 28, Col: 17>
+<OPERATOR, "=", Line: 28, Col: 32>
+<INTEGER_LITERAL, "100", Line: 28, Col: 34>
+<OPERATOR, "*", Line: 28, Col: 38>
+<FLOAT_LITERAL, "2.5e2", Line: 28, Col: 40>
+<PUNCTUATOR, ";", Line: 28, Col: 45>
+<KEYWORD, "return", Line: 29, Col: 9>
+<IDENTIFIER, "Total_sum_2024", Line: 29, Col: 16>
+<PUNCTUATOR, ";", Line: 29, Col: 30>
+<PUNCTUATOR, "}", Line: 30, Col: 5>
+<KEYWORD, "finish", Line: 32, Col: 1>
+
+---------------------------------------------------------------------------------------------------------
+
+TestResult 2: 
+
+==================================================
+          RUNNING MANUAL SCANNER
+==================================================
+<KEYWORD, "start", Line: 2, Col: 1>
+<KEYWORD, "declare", Line: 3, Col: 5>
+<IDENTIFIER, "Result_1", Line: 3, Col: 13>
+<OPERATOR, "=", Line: 3, Col: 22>
+<INTEGER_LITERAL, "10", Line: 3, Col: 24>
+<OPERATOR, "+", Line: 3, Col: 27>
+<INTEGER_LITERAL, "5", Line: 3, Col: 29>
+<OPERATOR, "*", Line: 3, Col: 31>
+<INTEGER_LITERAL, "2", Line: 3, Col: 33>
+<OPERATOR, "**", Line: 3, Col: 35>
+<INTEGER_LITERAL, "3", Line: 3, Col: 38>
+<OPERATOR, "-", Line: 3, Col: 40>
+<INTEGER_LITERAL, "4", Line: 3, Col: 42>
+<OPERATOR, "/", Line: 3, Col: 44>
+<INTEGER_LITERAL, "2", Line: 3, Col: 46>
+<PUNCTUATOR, ";", Line: 3, Col: 47>
+<KEYWORD, "declare", Line: 4, Col: 5>
+<IDENTIFIER, "Result_2", Line: 4, Col: 13>
+<OPERATOR, "=", Line: 4, Col: 22>
+<PUNCTUATOR, "(", Line: 4, Col: 24>
+<INTEGER_LITERAL, "10", Line: 4, Col: 25>
+<OPERATOR, "+", Line: 4, Col: 28>
+<INTEGER_LITERAL, "5", Line: 4, Col: 30>
+<PUNCTUATOR, ")", Line: 4, Col: 31>
+<OPERATOR, "*", Line: 4, Col: 33>
+<PUNCTUATOR, "(", Line: 4, Col: 35>
+<INTEGER_LITERAL, "2", Line: 4, Col: 36>
+<OPERATOR, "**", Line: 4, Col: 38>
+<INTEGER_LITERAL, "3", Line: 4, Col: 41>
+<OPERATOR, "-", Line: 4, Col: 43>
+<INTEGER_LITERAL, "4", Line: 4, Col: 45>
+<PUNCTUATOR, ")", Line: 4, Col: 46>
+<OPERATOR, "/", Line: 4, Col: 48>
+<INTEGER_LITERAL, "2", Line: 4, Col: 50>
+<PUNCTUATOR, ";", Line: 4, Col: 51>
+<KEYWORD, "declare", Line: 6, Col: 5>
+<IDENTIFIER, "X", Line: 6, Col: 13>
+<OPERATOR, "=", Line: 6, Col: 15>
+<INTEGER_LITERAL, "15", Line: 6, Col: 17>
+<PUNCTUATOR, ";", Line: 6, Col: 19>
+<KEYWORD, "declare", Line: 7, Col: 5>
+<IDENTIFIER, "Y", Line: 7, Col: 13>
+<OPERATOR, "=", Line: 7, Col: 15>
+<INTEGER_LITERAL, "20", Line: 7, Col: 17>
+<PUNCTUATOR, ";", Line: 7, Col: 19>
+<KEYWORD, "condition", Line: 9, Col: 5>
+<PUNCTUATOR, "(", Line: 9, Col: 15>
+<PUNCTUATOR, "(", Line: 9, Col: 16>
+<IDENTIFIER, "X", Line: 9, Col: 17>
+<OPERATOR, "<=", Line: 9, Col: 19>
+<IDENTIFIER, "Y", Line: 9, Col: 22>
+<OPERATOR, "&&", Line: 9, Col: 24>
+<IDENTIFIER, "X", Line: 9, Col: 27>
+<OPERATOR, "!=", Line: 9, Col: 29>
+<INTEGER_LITERAL, "0", Line: 9, Col: 32>
+<PUNCTUATOR, ")", Line: 9, Col: 33>
+<OPERATOR, "||", Line: 9, Col: 35>
+<OPERATOR, "!", Line: 9, Col: 38>
+<PUNCTUATOR, "(", Line: 9, Col: 39>
+<IDENTIFIER, "Y", Line: 9, Col: 40>
+<OPERATOR, "==", Line: 9, Col: 42>
+<INTEGER_LITERAL, "20", Line: 9, Col: 45>
+<PUNCTUATOR, ")", Line: 9, Col: 47>
+<PUNCTUATOR, ")", Line: 9, Col: 48>
+<PUNCTUATOR, "{", Line: 9, Col: 50>
+<IDENTIFIER, "X", Line: 10, Col: 9>
+<OPERATOR, "+=", Line: 10, Col: 11>
+<INTEGER_LITERAL, "5", Line: 10, Col: 14>
+<PUNCTUATOR, ";", Line: 10, Col: 15>
+<IDENTIFIER, "Y", Line: 11, Col: 9>
+<OPERATOR, "-=", Line: 11, Col: 11>
+<INTEGER_LITERAL, "10", Line: 11, Col: 14>
+<PUNCTUATOR, ";", Line: 11, Col: 16>
+<IDENTIFIER, "X", Line: 12, Col: 9>
+<OPERATOR, "*=", Line: 12, Col: 11>
+<INTEGER_LITERAL, "2", Line: 12, Col: 14>
+<PUNCTUATOR, ";", Line: 12, Col: 15>
+<PUNCTUATOR, "}", Line: 13, Col: 5>
+<KEYWORD, "finish", Line: 14, Col: 1>
+
+--- Scanner Statistics ---
+Total Tokens Found: 79
+Lines Processed: 14
+Comments Removed: 1
+
+No lexical errors found! Scanner completed successfully.
+
+--- Symbol Table ---
+Name                 | Type            | First Occur | Frequency
+----------------------------------------------------------------
+Result_1             | IDENTIFIER      | Line: 3     | Freq: 1
+Result_2             | IDENTIFIER      | Line: 4     | Freq: 1
+X                    | IDENTIFIER      | Line: 6     | Freq: 5
+Y                    | IDENTIFIER      | Line: 7     | Freq: 4
+
+==================================================
+          RUNNING JFLEX SCANNER
+==================================================
+<KEYWORD, "start", Line: 2, Col: 1>
+<KEYWORD, "declare", Line: 3, Col: 5>
+<IDENTIFIER, "Result_1", Line: 3, Col: 13>
+<OPERATOR, "=", Line: 3, Col: 22>
+<INTEGER_LITERAL, "10", Line: 3, Col: 24>
+<OPERATOR, "+", Line: 3, Col: 27>
+<INTEGER_LITERAL, "5", Line: 3, Col: 29>
+<OPERATOR, "*", Line: 3, Col: 31>
+<INTEGER_LITERAL, "2", Line: 3, Col: 33>
+<OPERATOR, "**", Line: 3, Col: 35>
+<INTEGER_LITERAL, "3", Line: 3, Col: 38>
+<OPERATOR, "-", Line: 3, Col: 40>
+<INTEGER_LITERAL, "4", Line: 3, Col: 42>
+<OPERATOR, "/", Line: 3, Col: 44>
+<INTEGER_LITERAL, "2", Line: 3, Col: 46>
+<PUNCTUATOR, ";", Line: 3, Col: 47>
+<KEYWORD, "declare", Line: 4, Col: 5>
+<IDENTIFIER, "Result_2", Line: 4, Col: 13>
+<OPERATOR, "=", Line: 4, Col: 22>
+<PUNCTUATOR, "(", Line: 4, Col: 24>
+<INTEGER_LITERAL, "10", Line: 4, Col: 25>
+<OPERATOR, "+", Line: 4, Col: 28>
+<INTEGER_LITERAL, "5", Line: 4, Col: 30>
+<PUNCTUATOR, ")", Line: 4, Col: 31>
+<OPERATOR, "*", Line: 4, Col: 33>
+<PUNCTUATOR, "(", Line: 4, Col: 35>
+<INTEGER_LITERAL, "2", Line: 4, Col: 36>
+<OPERATOR, "**", Line: 4, Col: 38>
+<INTEGER_LITERAL, "3", Line: 4, Col: 41>
+<OPERATOR, "-", Line: 4, Col: 43>
+<INTEGER_LITERAL, "4", Line: 4, Col: 45>
+<PUNCTUATOR, ")", Line: 4, Col: 46>
+<OPERATOR, "/", Line: 4, Col: 48>
+<INTEGER_LITERAL, "2", Line: 4, Col: 50>
+<PUNCTUATOR, ";", Line: 4, Col: 51>
+<KEYWORD, "declare", Line: 6, Col: 5>
+<IDENTIFIER, "X", Line: 6, Col: 13>
+<OPERATOR, "=", Line: 6, Col: 15>
+<INTEGER_LITERAL, "15", Line: 6, Col: 17>
+<PUNCTUATOR, ";", Line: 6, Col: 19>
+<KEYWORD, "declare", Line: 7, Col: 5>
+<IDENTIFIER, "Y", Line: 7, Col: 13>
+<OPERATOR, "=", Line: 7, Col: 15>
+<INTEGER_LITERAL, "20", Line: 7, Col: 17>
+<PUNCTUATOR, ";", Line: 7, Col: 19>
+<KEYWORD, "condition", Line: 9, Col: 5>
+<PUNCTUATOR, "(", Line: 9, Col: 15>
+<PUNCTUATOR, "(", Line: 9, Col: 16>
+<IDENTIFIER, "X", Line: 9, Col: 17>
+<OPERATOR, "<=", Line: 9, Col: 19>
+<IDENTIFIER, "Y", Line: 9, Col: 22>
+<OPERATOR, "&&", Line: 9, Col: 24>
+<IDENTIFIER, "X", Line: 9, Col: 27>
+<OPERATOR, "!=", Line: 9, Col: 29>
+<INTEGER_LITERAL, "0", Line: 9, Col: 32>
+<PUNCTUATOR, ")", Line: 9, Col: 33>
+<OPERATOR, "||", Line: 9, Col: 35>
+<OPERATOR, "!", Line: 9, Col: 38>
+<PUNCTUATOR, "(", Line: 9, Col: 39>
+<IDENTIFIER, "Y", Line: 9, Col: 40>
+<OPERATOR, "==", Line: 9, Col: 42>
+<INTEGER_LITERAL, "20", Line: 9, Col: 45>
+<PUNCTUATOR, ")", Line: 9, Col: 47>
+<PUNCTUATOR, ")", Line: 9, Col: 48>
+<PUNCTUATOR, "{", Line: 9, Col: 50>
+<IDENTIFIER, "X", Line: 10, Col: 9>
+<OPERATOR, "+=", Line: 10, Col: 11>
+<INTEGER_LITERAL, "5", Line: 10, Col: 14>
+<PUNCTUATOR, ";", Line: 10, Col: 15>
+<IDENTIFIER, "Y", Line: 11, Col: 9>
+<OPERATOR, "-=", Line: 11, Col: 11>
+<INTEGER_LITERAL, "10", Line: 11, Col: 14>
+<PUNCTUATOR, ";", Line: 11, Col: 16>
+<IDENTIFIER, "X", Line: 12, Col: 9>
+<OPERATOR, "*=", Line: 12, Col: 11>
+<INTEGER_LITERAL, "2", Line: 12, Col: 14>
+<PUNCTUATOR, ";", Line: 12, Col: 15>
+<PUNCTUATOR, "}", Line: 13, Col: 5>
+<KEYWORD, "finish", Line: 14, Col: 1>
+
+_________________________________________________________________________________________________________
+
+TestResult 3: 
+
+==================================================
+          RUNNING MANUAL SCANNER
+==================================================
+<KEYWORD, "start", Line: 2, Col: 1>
+<KEYWORD, "declare", Line: 3, Col: 5>
+<IDENTIFIER, "Quote", Line: 3, Col: 13>
+<OPERATOR, "=", Line: 3, Col: 19>
+<STRING_LITERAL, ""The professor said, \"Plagiarism = ZERO marks\" \n \t \r "", Line: 3, Col: 21>
+<PUNCTUATOR, ";", Line: 3, Col: 80>
+<KEYWORD, "declare", Line: 4, Col: 5>
+<IDENTIFIER, "Path", Line: 4, Col: 13>
+<OPERATOR, "=", Line: 4, Col: 18>
+<STRING_LITERAL, ""C:\\Users\\Student\\workspace"", Line: 4, Col: 20>
+<PUNCTUATOR, ";", Line: 4, Col: 51>
+<KEYWORD, "declare", Line: 6, Col: 5>
+<IDENTIFIER, "Newline_char", Line: 6, Col: 13>
+<OPERATOR, "=", Line: 6, Col: 26>
+<CHAR_LITERAL, "'\n'", Line: 6, Col: 28>
+<PUNCTUATOR, ";", Line: 6, Col: 32>
+<KEYWORD, "declare", Line: 7, Col: 5>
+<IDENTIFIER, "Tab_char", Line: 7, Col: 13>
+<OPERATOR, "=", Line: 7, Col: 22>
+<CHAR_LITERAL, "'\t'", Line: 7, Col: 24>
+<PUNCTUATOR, ";", Line: 7, Col: 28>
+<KEYWORD, "declare", Line: 8, Col: 5>
+<IDENTIFIER, "Slash_char", Line: 8, Col: 13>
+<OPERATOR, "=", Line: 8, Col: 24>
+<CHAR_LITERAL, "'\\'", Line: 8, Col: 26>
+<PUNCTUATOR, ";", Line: 8, Col: 30>
+<KEYWORD, "finish", Line: 9, Col: 1>
+
+--- Scanner Statistics ---
+Total Tokens Found: 27
+Lines Processed: 9
+Comments Removed: 1
+
+No lexical errors found! Scanner completed successfully.
+
+--- Symbol Table ---
+Name                 | Type            | First Occur | Frequency
+----------------------------------------------------------------
+Quote                | IDENTIFIER      | Line: 3     | Freq: 1
+Path                 | IDENTIFIER      | Line: 4     | Freq: 1
+Newline_char         | IDENTIFIER      | Line: 6     | Freq: 1
+Tab_char             | IDENTIFIER      | Line: 7     | Freq: 1
+Slash_char           | IDENTIFIER      | Line: 8     | Freq: 1
+
+==================================================
+          RUNNING JFLEX SCANNER
+==================================================
+<KEYWORD, "start", Line: 2, Col: 1>
+<KEYWORD, "declare", Line: 3, Col: 5>
+<IDENTIFIER, "Quote", Line: 3, Col: 13>
+<OPERATOR, "=", Line: 3, Col: 19>
+<STRING_LITERAL, ""The professor said, \"Plagiarism = ZERO marks\" \n \t \r "", Line: 3, Col: 21>
+<PUNCTUATOR, ";", Line: 3, Col: 80>
+<KEYWORD, "declare", Line: 4, Col: 5>
+<IDENTIFIER, "Path", Line: 4, Col: 13>
+<OPERATOR, "=", Line: 4, Col: 18>
+<STRING_LITERAL, ""C:\\Users\\Student\\workspace"", Line: 4, Col: 20>
+<PUNCTUATOR, ";", Line: 4, Col: 51>
+<KEYWORD, "declare", Line: 6, Col: 5>
+<IDENTIFIER, "Newline_char", Line: 6, Col: 13>
+<OPERATOR, "=", Line: 6, Col: 26>
+<CHAR_LITERAL, "'\n'", Line: 6, Col: 28>
+<PUNCTUATOR, ";", Line: 6, Col: 32>
+<KEYWORD, "declare", Line: 7, Col: 5>
+<IDENTIFIER, "Tab_char", Line: 7, Col: 13>
+<OPERATOR, "=", Line: 7, Col: 22>
+<CHAR_LITERAL, "'\t'", Line: 7, Col: 24>
+<PUNCTUATOR, ";", Line: 7, Col: 28>
+<KEYWORD, "declare", Line: 8, Col: 5>
+<IDENTIFIER, "Slash_char", Line: 8, Col: 13>
+<OPERATOR, "=", Line: 8, Col: 24>
+<CHAR_LITERAL, "'\\'", Line: 8, Col: 26>
+<PUNCTUATOR, ";", Line: 8, Col: 30>
+<KEYWORD, "finish", Line: 9, Col: 1>
+
+
+__________________________________________________________________________________________________________
+
+TestResult 4: 
+
+==================================================
+          RUNNING MANUAL SCANNER
+==================================================
+<KEYWORD, "start", Line: 2, Col: 1>
+<KEYWORD, "declare", Line: 4, Col: 5>
+<IDENTIFIER, "Price", Line: 4, Col: 13>
+<OPERATOR, "=", Line: 4, Col: 19>
+<INTEGER_LITERAL, "100", Line: 4, Col: 22>
+<PUNCTUATOR, ";", Line: 4, Col: 25>
+<KEYWORD, "declare", Line: 5, Col: 5>
+<IDENTIFIER, "Email", Line: 5, Col: 13>
+<OPERATOR, "=", Line: 5, Col: 19>
+<PUNCTUATOR, ";", Line: 5, Col: 32>
+<KEYWORD, "declare", Line: 8, Col: 5>
+<IDENTIFIER, "Bad_float", Line: 8, Col: 13>
+<OPERATOR, "=", Line: 8, Col: 23>
+<FLOAT_LITERAL, "3.14", Line: 8, Col: 25>
+<INTEGER_LITERAL, "15", Line: 8, Col: 30>
+<PUNCTUATOR, ";", Line: 8, Col: 32>
+<KEYWORD, "declare", Line: 9, Col: 5>
+<IDENTIFIER, "Too_long_float", Line: 9, Col: 13>
+<OPERATOR, "=", Line: 9, Col: 28>
+<PUNCTUATOR, ";", Line: 9, Col: 41>
+<KEYWORD, "declare", Line: 12, Col: 5>
+<OPERATOR, "=", Line: 12, Col: 25>
+<INTEGER_LITERAL, "50", Line: 12, Col: 27>
+<PUNCTUATOR, ";", Line: 12, Col: 29>
+<KEYWORD, "declare", Line: 15, Col: 5>
+<IDENTIFIER, "Bad_string", Line: 15, Col: 13>
+<OPERATOR, "=", Line: 15, Col: 24>
+
+--- Scanner Statistics ---
+Total Tokens Found: 27
+Lines Processed: 16
+Comments Removed: 5
+
+=== Lexical Errors Detected (8) ===
+Type: Invalid Character | Line: 4    | Col: 21   | Lexeme: '$'        | Reason: Character not recognized in language grammar.
+Type: Invalid Identifier | Line: 5    | Col: 21   | Lexeme: 'user'     | Reason: Exceeds length limits or contains invalid characters.
+Type: Invalid Character | Line: 5    | Col: 25   | Lexeme: '@'        | Reason: Character not recognized in language grammar.
+Type: Invalid Identifier | Line: 5    | Col: 26   | Lexeme: 'domain'   | Reason: Exceeds length limits or contains invalid characters.
+Type: Invalid Character | Line: 8    | Col: 29   | Lexeme: '.'        | Reason: Character not recognized in language grammar.
+Type: Malformed Literal | Line: 9    | Col: 30   | Lexeme: '1.123456789' | Reason: Exceeds decimal limits or invalid format.
+Type: Invalid Identifier | Line: 12   | Col: 13   | Lexeme: 'invalidName' | Reason: Exceeds length limits or contains invalid characters.
+Type: Malformed Literal | Line: 15   | Col: 26   | Lexeme: '"This string never ends
+finish
+' | Reason: Unterminated string or character literal.
+
+--- Symbol Table ---
+Name                 | Type            | First Occur | Frequency
+----------------------------------------------------------------
+Price                | IDENTIFIER      | Line: 4     | Freq: 1
+Email                | IDENTIFIER      | Line: 5     | Freq: 1
+Bad_float            | IDENTIFIER      | Line: 8     | Freq: 1
+Too_long_float       | IDENTIFIER      | Line: 9     | Freq: 1
+Bad_string           | IDENTIFIER      | Line: 15    | Freq: 1
+
+==================================================
+          RUNNING JFLEX SCANNER
+==================================================
+<KEYWORD, "start", Line: 2, Col: 1>
+<KEYWORD, "declare", Line: 4, Col: 5>
+<IDENTIFIER, "Price", Line: 4, Col: 13>
+<OPERATOR, "=", Line: 4, Col: 19>
+<ERROR, "$", Line: 4, Col: 21>
+<INTEGER_LITERAL, "100", Line: 4, Col: 22>
+<PUNCTUATOR, ";", Line: 4, Col: 25>
+<KEYWORD, "declare", Line: 5, Col: 5>
+<IDENTIFIER, "Email", Line: 5, Col: 13>
+<OPERATOR, "=", Line: 5, Col: 19>
+<ERROR, "u", Line: 5, Col: 21>
+<ERROR, "s", Line: 5, Col: 22>
+<ERROR, "e", Line: 5, Col: 23>
+<ERROR, "r", Line: 5, Col: 24>
+<ERROR, "@", Line: 5, Col: 25>
+<ERROR, "d", Line: 5, Col: 26>
+<ERROR, "o", Line: 5, Col: 27>
+<ERROR, "m", Line: 5, Col: 28>
+<ERROR, "a", Line: 5, Col: 29>
+<ERROR, "i", Line: 5, Col: 30>
+<ERROR, "n", Line: 5, Col: 31>
+<PUNCTUATOR, ";", Line: 5, Col: 32>
+<KEYWORD, "declare", Line: 8, Col: 5>
+<IDENTIFIER, "Bad_float", Line: 8, Col: 13>
+<OPERATOR, "=", Line: 8, Col: 23>
+<FLOAT_LITERAL, "3.14", Line: 8, Col: 25>
+<ERROR, ".", Line: 8, Col: 29>
+<INTEGER_LITERAL, "15", Line: 8, Col: 30>
+<PUNCTUATOR, ";", Line: 8, Col: 32>
+<KEYWORD, "declare", Line: 9, Col: 5>
+<IDENTIFIER, "Too_long_float", Line: 9, Col: 13>
+<OPERATOR, "=", Line: 9, Col: 28>
+<FLOAT_LITERAL, "1.123456", Line: 9, Col: 30>
+<INTEGER_LITERAL, "789", Line: 9, Col: 38>
+<PUNCTUATOR, ";", Line: 9, Col: 41>
+<KEYWORD, "declare", Line: 12, Col: 5>
+<ERROR, "i", Line: 12, Col: 13>
+<ERROR, "n", Line: 12, Col: 14>
+<ERROR, "v", Line: 12, Col: 15>
+<ERROR, "a", Line: 12, Col: 16>
+<ERROR, "l", Line: 12, Col: 17>
+<ERROR, "i", Line: 12, Col: 18>
+<ERROR, "d", Line: 12, Col: 19>
+<IDENTIFIER, "Name", Line: 12, Col: 20>
+<OPERATOR, "=", Line: 12, Col: 25>
+<INTEGER_LITERAL, "50", Line: 12, Col: 27>
+<PUNCTUATOR, ";", Line: 12, Col: 29>
+<KEYWORD, "declare", Line: 15, Col: 5>
+<IDENTIFIER, "Bad_string", Line: 15, Col: 13>
+<OPERATOR, "=", Line: 15, Col: 24>
+<ERROR, """, Line: 15, Col: 26>
+<IDENTIFIER, "This", Line: 15, Col: 27>
+<ERROR, "s", Line: 15, Col: 32>
+<ERROR, "t", Line: 15, Col: 33>
+<ERROR, "r", Line: 15, Col: 34>
+<ERROR, "i", Line: 15, Col: 35>
+<ERROR, "n", Line: 15, Col: 36>
+<ERROR, "g", Line: 15, Col: 37>
+<ERROR, "n", Line: 15, Col: 39>
+<ERROR, "e", Line: 15, Col: 40>
+<ERROR, "v", Line: 15, Col: 41>
+<ERROR, "e", Line: 15, Col: 42>
+<ERROR, "r", Line: 15, Col: 43>
+<ERROR, "e", Line: 15, Col: 45>
+<ERROR, "n", Line: 15, Col: 46>
+<ERROR, "d", Line: 15, Col: 47>
+<ERROR, "s", Line: 15, Col: 48>
+<KEYWORD, "finish", Line: 16, Col: 1>
+
+____________________________________________________________________________________________________________
+
+TestResult 5: 
+
+==================================================
+          RUNNING MANUAL SCANNER
+==================================================
+Error: Unclosed multi-line comment starting at line 14
+<KEYWORD, "start", Line: 1, Col: 1>
+<KEYWORD, "declare", Line: 3, Col: 5>
+<IDENTIFIER, "A", Line: 3, Col: 13>
+<OPERATOR, "=", Line: 3, Col: 15>
+<INTEGER_LITERAL, "10", Line: 3, Col: 17>
+<PUNCTUATOR, ";", Line: 3, Col: 19>
+<KEYWORD, "declare", Line: 10, Col: 5>
+<IDENTIFIER, "B", Line: 10, Col: 13>
+<OPERATOR, "=", Line: 10, Col: 15>
+<INTEGER_LITERAL, "20", Line: 10, Col: 17>
+<PUNCTUATOR, ";", Line: 10, Col: 19>
+
+--- Scanner Statistics ---
+Total Tokens Found: 11
+Lines Processed: 16
+Comments Removed: 4
+
+No lexical errors found! Scanner completed successfully.
+
+--- Symbol Table ---
+Name                 | Type            | First Occur | Frequency
+----------------------------------------------------------------
+A                    | IDENTIFIER      | Line: 3     | Freq: 1
+B                    | IDENTIFIER      | Line: 10    | Freq: 1
+
+==================================================
+          RUNNING JFLEX SCANNER
+==================================================
+<KEYWORD, "start", Line: 1, Col: 1>
+<KEYWORD, "declare", Line: 3, Col: 5>
+<IDENTIFIER, "A", Line: 3, Col: 13>
+<OPERATOR, "=", Line: 3, Col: 15>
+<INTEGER_LITERAL, "10", Line: 3, Col: 17>
+<PUNCTUATOR, ";", Line: 3, Col: 19>
+<KEYWORD, "declare", Line: 10, Col: 5>
+<IDENTIFIER, "B", Line: 10, Col: 13>
+<OPERATOR, "=", Line: 10, Col: 15>
+<INTEGER_LITERAL, "20", Line: 10, Col: 17>
+<PUNCTUATOR, ";", Line: 10, Col: 19>
+<ERROR, "#", Line: 14, Col: 5>
+<OPERATOR, "*", Line: 14, Col: 6>
+<IDENTIFIER, "Unclosed", Line: 14, Col: 8>
+<ERROR, "m", Line: 14, Col: 17>
+<ERROR, "u", Line: 14, Col: 18>
+<ERROR, "l", Line: 14, Col: 19>
+<ERROR, "t", Line: 14, Col: 20>
+<ERROR, "i", Line: 14, Col: 21>
+<OPERATOR, "-", Line: 14, Col: 22>
+<ERROR, "l", Line: 14, Col: 23>
+<ERROR, "i", Line: 14, Col: 24>
+<ERROR, "n", Line: 14, Col: 25>
+<ERROR, "e", Line: 14, Col: 26>
+<ERROR, "c", Line: 14, Col: 28>
+<ERROR, "o", Line: 14, Col: 29>
+<ERROR, "m", Line: 14, Col: 30>
+<ERROR, "m", Line: 14, Col: 31>
+<ERROR, "e", Line: 14, Col: 32>
+<ERROR, "n", Line: 14, Col: 33>
+<ERROR, "t", Line: 14, Col: 34>
+<ERROR, "b", Line: 14, Col: 36>
+<ERROR, "e", Line: 14, Col: 37>
+<ERROR, "l", Line: 14, Col: 38>
+<ERROR, "o", Line: 14, Col: 39>
+<ERROR, "w", Line: 14, Col: 40>
+<PUNCTUATOR, "(", Line: 14, Col: 42>
+<IDENTIFIER, "This", Line: 14, Col: 43>
+<ERROR, "w", Line: 14, Col: 48>
+<ERROR, "i", Line: 14, Col: 49>
+<ERROR, "l", Line: 14, Col: 50>
+<ERROR, "l", Line: 14, Col: 51>
+<ERROR, "t", Line: 14, Col: 53>
+<ERROR, "r", Line: 14, Col: 54>
+<ERROR, "i", Line: 14, Col: 55>
+<ERROR, "g", Line: 14, Col: 56>
+<ERROR, "g", Line: 14, Col: 57>
+<ERROR, "e", Line: 14, Col: 58>
+<ERROR, "r", Line: 14, Col: 59>
+<ERROR, "a", Line: 14, Col: 61>
+<ERROR, "n", Line: 14, Col: 62>
+<ERROR, "e", Line: 14, Col: 64>
+<ERROR, "r", Line: 14, Col: 65>
+<ERROR, "r", Line: 14, Col: 66>
+<ERROR, "o", Line: 14, Col: 67>
+<ERROR, "r", Line: 14, Col: 68>
+<PUNCTUATOR, ")", Line: 14, Col: 69>
+<KEYWORD, "finish", Line: 16, Col: 1>
+
+_________________________________________________________________________________________________

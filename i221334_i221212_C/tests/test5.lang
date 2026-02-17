@@ -1,0 +1,16 @@
+start
+    ## This is a standard single line comment
+    declare A = 10; ## Inline comment after code
+    
+    #* This is a multi-line comment.
+       It spans several lines.
+       Special characters inside should be ignored: ++ == "hello"
+    *#
+    
+    declare B = 20;
+    
+    #* This is a multi-line comment on a single line *#
+    
+    #* Unclosed multi-line comment below (This will trigger an error)
+       
+finish

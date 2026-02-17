@@ -1,0 +1,9 @@
+## Testing strings and characters with escape sequences
+start
+    declare Quote = "The professor said, \"Plagiarism = ZERO marks\" \n \t \r ";
+    declare Path = "C:\\Users\\Student\\workspace";
+    
+    declare Newline_char = '\n';
+    declare Tab_char = '\t';
+    declare Slash_char = '\\';
+finish

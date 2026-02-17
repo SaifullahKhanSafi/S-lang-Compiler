@@ -1,0 +1,16 @@
+#* Testing Error Handling and Recovery *#
+start
+    ## Invalid Characters
+    declare Price = $100;
+    declare Email = user@domain;
+    
+    ## Malformed Literals
+    declare Bad_float = 3.14.15;
+    declare Too_long_float = 1.123456789;
+    
+    ## Invalid Identifiers (Starts with lowercase)
+    declare invalidName = 50;
+    
+    ## Unterminated String
+    declare Bad_string = "This string never ends
+finish

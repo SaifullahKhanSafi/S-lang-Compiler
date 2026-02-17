@@ -1,0 +1,11 @@
+# Compiled class files
+bin/
+*.class
+
+# Eclipse configuration files
+.settings/
+.classpath
+.project
+
+# JFlex archive (Optional, if you kept the .tar.gz in the folder)
+*.tar.gz

@@ -1,0 +1,32 @@
+#* CS4031 - test1.lang
+   This test file contains all valid token categories:
+   Keywords, Identifiers, Literals, Operators, and Punctuators.
+*#
+
+start
+    ## Variable Declarations
+    declare Count = 0;
+    declare Pi_value = 3.14159;
+    declare IsValid = true;
+    declare Greeting = "Hello, Lexer!";
+    declare Letter = 'A';
+
+    ## A simple loop demonstrating relational and arithmetic operators
+    loop (Count <= 10) {
+        Count++;
+        
+        condition (Count == 5) {
+            output("Halfway there!");
+            continue;
+        } else {
+            Count += 1;
+        }
+    }
+
+    ## Function call and return testing
+    function Calculate_sum() {
+        declare Total_sum_2024 = 100 * 2.5e2;
+        return Total_sum_2024;
+    }
+
+finish
